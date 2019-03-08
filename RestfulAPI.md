@@ -1,5 +1,5 @@
 # Ver1.0
-## 회원관리 member.js
+### 회원관리 member.js
 * POST 
   * 회원가입 : /api/member/signup
   * 로그인 : /api/member/signin
@@ -13,7 +13,7 @@
   * 회원정보수정 : /api/member
   * 회원위치수정 : /api/member-place
   
-## 친구 관리  member-friend.js
+### 친구 관리  member-friend.js
 * POST
   * 친구 추가 : /api/friend
 * GET friend.js [from ~의 , to ~친구]
@@ -24,7 +24,7 @@
 * PUT
   * 즐겨 찾기 설정 : /api/friend
 
-## 그룹 관리 chatting_group.js
+### 그룹 관리 chatting_group.js
 * POST
   * 장소 검색 : /api/search-place
     * 채팅의 위도 경도를 데이터 베이스에 저장된것을 가져온다
@@ -41,7 +41,7 @@
   * 그룹 수정 : /api/group
   * 그룹 참여 : /api/group-partipant
 
-## 채팅그룹 participant.js
+### 채팅그룹 participant.js
 * POST 
   * 참여요청 : /api/participant
 * DELETE
@@ -51,7 +51,7 @@
 * GET
   * 참여자 목록 : /api/participant
 
-## 채팅 관리 chat.js
+### 채팅 관리 chat.js
 * POST 
   * 채팅 입력 : /api/chat
 * DELETE
@@ -61,7 +61,7 @@
 * GET
   * 채팅 목록 : /api/chat
 
-## 카테고리 category.js
+### 카테고리 category.js
 * POST 
   * 카테고리 생성: /api/category
 * DELETE
