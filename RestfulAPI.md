@@ -2,10 +2,12 @@
 ### 회원관리 member.js
 * POST 
   * 회원가입 : /api/member/signup
+    * 이메일 체크 : /api/member/signup/email
   * 로그인 : /api/member/signin
   * 회원정보 찾기 : /api/member/forgot-password
   * 나의 친구 검색 : /api/member/search-friend
   * 유저 검색 : /api/member/search-member
+ 
 
 * DELETE
   * 회원탈퇴 : /api/member
