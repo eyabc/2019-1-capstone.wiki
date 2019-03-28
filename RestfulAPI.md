@@ -19,7 +19,7 @@
 * POST
   * 친구 추가 : /api/friend
 * GET friend.js [from ~의 , to ~친구]
-  * 친구 목록 : /api/friend
+  * 친구 목록 : /api/friend/:midx
 
 * DELETE
   * 친구 삭제 : /api/friend
@@ -36,7 +36,7 @@
   * 주제별 검색 : /api/search-theme
   * 새 그룹 생성 : /api/group
 * GET   
-  * 그룹목록 : /api/group
+  * 그룹목록 : /api/group/:midx
 * DELETE
   * 그룹 삭제 : /api/group
 * PUT
