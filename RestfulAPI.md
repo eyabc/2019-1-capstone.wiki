@@ -1,7 +1,7 @@
 # Ver1.0
 ### 회원관리 member.js
 * GET 
-  * 친구 정보 가져오가 : /api/member/:idx
+  * 친구 정보 가져오가 : /api/member/:friend
 
 * POST 
   * 회원가입 : /api/member/signup
