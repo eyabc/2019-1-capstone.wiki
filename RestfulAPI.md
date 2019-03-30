@@ -25,7 +25,7 @@
   * 친구 목록 : /api/friend/:midx
 
 * DELETE
-  * 친구 삭제 : /api/friend
+  * 친구 삭제 : /api/friend/:midx/:friend
 * PUT
   * 즐겨 찾기 설정 : /api/friend
 
