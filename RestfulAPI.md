@@ -27,7 +27,7 @@
 * DELETE
   * 친구 삭제 : /api/friend/:midx/:friend
 * PUT
-  * 즐겨 찾기 설정 : /api/friend
+  * 즐겨 찾기 설정 : /api/friend/favorite/:midx/:friend
 
 ### 그룹 관리 chatting_group.js
 * POST
