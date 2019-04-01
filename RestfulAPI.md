@@ -1,7 +1,7 @@
 # Ver1.0
 ### 회원관리 member.js
 * GET 
-  * 친구 정보 가져오가 : /api/member/:friend
+  * 친구 정보 가져오기 : /api/member/:friend
 
 * POST 
   * 회원가입 : /api/member/signup
@@ -15,8 +15,8 @@
 * DELETE
   * 회원탈퇴 : /api/member
 * PUT
-  * 회원정보수정 : /api/member
-  * 회원위치수정 : /api/member-place
+  * 회원정보수정 : /api/member/:idx
+
   
 ### 친구 관리  member-friend.js
 * POST
